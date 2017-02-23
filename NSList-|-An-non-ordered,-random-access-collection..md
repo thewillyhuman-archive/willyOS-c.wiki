@@ -13,6 +13,14 @@ willyOS makes it easy to create lists in your code using literals: simply surrou
     var emptyList = new NSList<string>();
 ```
 
+> ### Note
+> 
+> Remember to use the corresponding import at the beginning of your class to use NSList. As NSList is allocated at Foundation:
+> ```C#
+> using Foundation;
+> ```
+
+
 
 ###  Accessing Array Values
 When you need to perform an operation on all of an list's elements, use a foreach loop to iterate through the list’s contents.
