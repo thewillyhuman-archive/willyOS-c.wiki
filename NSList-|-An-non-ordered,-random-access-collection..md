@@ -7,7 +7,7 @@ willyOS makes it easy to create lists in your code using literals: simply surrou
     var oddNumbers = new NSList<int>() {1, 3, 5, 7, 9, 11, 13, 15};
 
     // An NSList of 'String' elements
-    var streets = new NSList<string>() {"Albemarle", "Brandywine", "Chesapeake"}
+    var streets = new NSList<string>() {"Albemarle", "Brandywine", "Chesapeake"};
 
     // An empty NSList
     var emptyList = new NSList<string>();
